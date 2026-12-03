@@ -9,14 +9,13 @@ The Ridge AI plugin for Claude: the Ridge AI connector plus a skill for preparin
 
   ```sh
   claude plugin marketplace add ridge-ai/claude-plugin
-  claude plugin install ridge-ai@ridge
+  claude plugin install ridge-ai@ridge-ai
   ```
 
 ## Release
 
-Raise `version` in `ridge-ai/.claude-plugin/plugin.json` with every release, or installed copies won't update. Check the plugin before pushing:
+Raise `version` in `ridge-ai/.claude-plugin/plugin.json` with every release, or installed copies won't update. Check the plugin and marketplace against the plugin directory's checks before pushing:
 
 ```sh
-claude plugin validate --strict ridge-ai
-claude plugin validate --strict .claude-plugin/marketplace.json
+pnpm validate
 ```

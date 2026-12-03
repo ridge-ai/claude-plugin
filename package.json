@@ -1,0 +1,7 @@
+{
+  "name": "ridge-claude-plugin",
+  "private": true,
+  "scripts": {
+    "validate": "claude plugin validate --strict --profile directory ridge-ai && claude plugin validate --strict .claude-plugin/marketplace.json"
+  }
+}
