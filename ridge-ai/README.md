@@ -1,11 +1,10 @@
 # Ridge AI
 
-Ridge turns tabular data into interactive data apps and dashboards that stay fast on millions of rows. This plugin connects Claude to Ridge and adds skills for getting started and for preparing data.
+Ridge turns tabular data into interactive data apps and dashboards that stay fast on millions of rows. This plugin connects Claude to Ridge and adds a skill for preparing data.
 
 ## What's included
 
 - **Ridge AI connector**: the hosted Ridge MCP server. Build a data app from a dataset, open it as an interactive view in the chat, ask for changes, publish it, and create embed links. You can also upload files, connect a warehouse or object store, and set refresh schedules.
-- **`get-started` skill**: helps new users take a first step, depending on whether they already have data apps, a dataset, or no data yet.
 - **`data-prep` skill**: guides you through turning raw or event-level data into a "gold" table that fits in the browser and serves the analysis you want. You build it in your own warehouse (BigQuery, Snowflake, Databricks and others) or as a Parquet file on your machine.
 
 ## Getting started

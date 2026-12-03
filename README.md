@@ -1,6 +1,6 @@
 # Ridge AI plugin for Claude
 
-The Ridge AI plugin for Claude: the Ridge AI connector plus skills for getting started and for preparing data. The plugin itself lives in [`ridge-ai/`](ridge-ai/); see its [README](ridge-ai/README.md).
+The Ridge AI plugin for Claude: the Ridge AI connector plus a skill for preparing data. The plugin itself lives in [`ridge-ai/`](ridge-ai/); see its [README](ridge-ai/README.md).
 
 ## Install
 
