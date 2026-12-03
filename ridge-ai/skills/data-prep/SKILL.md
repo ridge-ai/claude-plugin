@@ -1,6 +1,6 @@
 ---
 name: data-prep
-description: Prepare and aggregate data into a "gold" table or view that Ridge can use to back a dashboard (a ridge) or data agent. Use when a customer has raw or event-level data (warehouse tables, exports, CSV/Parquet files) that are too large, too wide, or the wrong shape for Ridge. Or, use when they ask how to get their data ready for Ridge, what grain to use, how to reduce rows, or how to build a gold view in BigQuery, Snowflake, Databricks or DuckDB.
+description: Prepare and aggregate data into a "gold" table or view that Ridge can use to back a data app that includes a dashboard and data agent. Use when a customer has raw or event-level data (warehouse tables, exports, CSV/Parquet files) that are too large, too wide, or the wrong shape for Ridge. Or, use when they ask how to get their data ready for Ridge, what grain to use, how to reduce rows, or how to build a gold view in BigQuery, Snowflake, Databricks or DuckDB.
 ---
 
 # Prepare data for Ridge
