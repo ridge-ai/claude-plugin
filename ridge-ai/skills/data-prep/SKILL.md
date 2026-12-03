@@ -172,7 +172,7 @@ Before you hand it to Ridge, check and report:
 - Warehouse table or view: add it as a dataset through a Ridge Data Connection (BigQuery, Snowflake, Databricks, Microsoft Fabric OneLake, Amazon S3, Cloudflare R2, Apache Iceberg). Connections can refresh on a schedule and be partitioned. Set the partition field agreed in step 1.
 - File: upload the Parquet file (with the Ridge MCP `upload_dataset`, or in the Ridge web app). Uploads don't refresh automatically and can't be partitioned.
 - Ridge's Transform Agent can do light fixes after upload (type casting, filters, renaming), but do the real shaping at the source.
-- Then build the dashboard (see the `build-ridge` skill), or point the existing demo-data ridge at the new dataset. Pass the same audience, decisions and questions from step 1, plus a note on the grain so the build agent knows what one row means.
+- Then build the dashboard, or point the existing demo-data ridge at the new dataset. Pass the same audience, decisions and questions from step 1, plus a note on the grain so the build agent knows what one row means.
 
 ### 10. Write a dataset note
 Put a short description beside the dataset (in warehouse column comments, a README, or the Ridge dataset description):
