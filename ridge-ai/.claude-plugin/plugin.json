@@ -11,7 +11,6 @@
   "repository": "https://github.com/ridge-ai/claude-plugin",
   "license": "MIT",
   "keywords": ["data", "dashboards", "data-apps", "analytics", "visualization", "data-prep"],
-  "icon": "./assets/ridge.png",
   "supportUrl": "https://support.ridgedata.ai",
   "privacyPolicyUrl": "https://www.ridgedata.ai/privacy",
   "termsOfServiceUrl": "https://app.ridgedata.ai/eula"
