@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ridge": {
+      "type": "http",
+      "url": "https://app.ridgedata.ai/api/v1/mcp"
+    }
+  }
+}

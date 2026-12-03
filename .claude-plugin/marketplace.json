@@ -1,0 +1,15 @@
+{
+  "name": "ridge",
+  "description": "Ridge's plugins for Claude: build, explore and embed interactive data apps and dashboards.",
+  "owner": {
+    "name": "Ridge AI",
+    "url": "https://ridgedata.ai"
+  },
+  "plugins": [
+    {
+      "name": "ridge-ai",
+      "source": "./ridge-ai",
+      "description": "Build, explore and embed interactive data apps and dashboards from your data, and prepare that data for Ridge."
+    }
+  ]
+}
