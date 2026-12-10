@@ -46,7 +46,7 @@ If the user can't say what one dashboard row should represent, propose it from t
 The dataset must fit in the viewer's browser. What has to fit is the **total size of the data**, not a row count. Rows are just the easiest way to estimate it.
 
 **As a starting guide, plan for about 1.5 million rows per dataset a viewer loads.** Treat this as a rule of thumb, not a hard limit. How far a dataset can actually go depends on its columns as much as its rows:
-- **Long text columns** (free-text notes, descriptions, URLs, JSON, long string IDs) take far more space than numbers, dates or short category labels. A few of them can matter more than an extra million rows.
+- **Long text columns** (free-text notes, descriptions, web links, JSON, long string IDs) take far more space than numbers, dates or short category labels. A few of them can matter more than an extra million rows.
 - **Many columns** add up, even when they're all numeric.
 - **Narrow tables** of numbers, dates and short categories can often go well past 1.5M rows. Wide or text-heavy tables may need to stay well under it.
 
@@ -79,7 +79,7 @@ For each source table or file, find out:
 - Test, demo, sandbox or internal records. Flag them. Exclude them only if the user agrees.
 - Out-of-range values (scores above 100, durations of many hours) that point to source errors.
 
-Use the warehouse's SQL, or DuckDB for local CSV/Parquet files (`duckdb -c "SELECT ... FROM 'file.parquet'"`).
+Use the warehouse's SQL, or DuckDB for local CSV and Parquet files.
 
 ### 4. Propose a gold shape
 **Check your definitions against the target.** If there's a target dashboard, compute the two or three numbers you noted in step 1 from the source. If they don't match, the definition is wrong (a code range, a filter, a join) or the target used a method you need to ask about. Resolve it before going further.
@@ -144,7 +144,7 @@ Removing names isn't enough. A row can still point to one person or one organiza
 
 ### 7. Build it
 **Materialize the gold data where the source lives.** If the source is in a warehouse or lake Ridge connects to, create the gold table or view in that same system, not as an export. Ridge then reads it through a Data Connection, refreshes it on a schedule and partitions it directly. For example, if the source is in BigQuery:
-- Create the gold table in a BigQuery dataset the Ridge connection's service account can read (for example `analytics_gold.training_by_trainee_plan`).
+- Create the gold table in a BigQuery dataset the Ridge connection's service account can read (for example a `training_by_trainee_plan` table in an `analytics_gold` dataset).
 - Keep it fresh with a scheduled query, or with the customer's dbt or Dataform job, at least as often as the dashboard needs.
 - Include the partition column agreed in step 1, so Ridge can partition on it.
 
@@ -175,7 +175,7 @@ Before you hand it to Ridge, check and report:
 - Then build the dashboard, or point the existing demo-data ridge at the new dataset. Pass the same audience, decisions and questions from step 1, plus a note on the grain so the build agent knows what one row means.
 
 ### 10. Write a dataset note
-Put a short description beside the dataset (in warehouse column comments, a README, or the Ridge dataset description):
+Put a short description beside the dataset (in warehouse column comments, a doc kept with the data, or the Ridge dataset description):
 - What one row is, and its key.
 - The partition field, if any.
 - Each column, in one line, including units and how missing values are coded.

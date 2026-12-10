@@ -9,23 +9,17 @@ Ridge turns tabular data into interactive data apps and dashboards that stay fas
 
 ## Getting started
 
-1. Install the plugin: add Ridge AI from the plugin directory in claude.ai, or in Claude Code run:
+1. Connect the Ridge AI connector and sign in with your Ridge account. You choose what access to grant at sign-in.
+2. Ask Claude, for example: "Show me my Ridge dashboards", or "Help me prepare our orders table for a Ridge dashboard."
 
-   ```
-   /plugin install ridge-ai --marketplace ridge-ai/claude-plugin
-   ```
-
-2. Connect the Ridge AI connector and sign in with your Ridge account. You choose what access to grant at sign-in.
-3. Ask Claude, for example: "Show me my Ridge dashboards", or "Help me prepare our orders table for a Ridge dashboard."
-
-You need a Ridge account. Learn more at [ridgedata.ai](https://ridgedata.ai).
+You need a Ridge account.
 
 ## Data and privacy
 
-- The connector talks only to `https://app.ridgedata.ai/api/v1/mcp`, and only after you sign in.
+- The connector talks only to Ridge's own server, and only after you sign in.
 - Build and edit requests, together with the dataset's profile, are processed by third-party AI model providers acting as Ridge's subprocessors.
 - Data apps load their data into your browser, so exploring stays on your device.
 - Ridge never deletes a data app or dataset from the chat.
 - The data prep skill runs no code of its own. Claude uses your own tools to work on your data, in your warehouse or on your machine.
 
-See the [privacy policy](https://www.ridgedata.ai/privacy) and the [terms](https://app.ridgedata.ai/eula). For help, visit [support.ridgedata.ai](https://support.ridgedata.ai).
+Ridge's privacy policy, terms and support are linked from this plugin's listing.
